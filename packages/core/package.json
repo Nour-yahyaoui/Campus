@@ -21,7 +21,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/nodemailer": "^7.0.4",
     "@types/pg": "^8.15.6",
     "@types/qrcode": "^1.5.6",
